@@ -1,0 +1,24 @@
+{
+    "model_type": "Linear Regression",
+    "training_samples": 5285,
+    "test_samples": 1322,
+    "n_features": 27,
+    "train_metrics": {
+        "mse": 4.347985385795991,
+        "rmse": 2.0851823387406654,
+        "mae": 0.4984513610469889,
+        "r2_score": 0.7173138373217006,
+        "mape": 0.6781251675929317
+    },
+    "test_metrics": {
+        "mse": 3.256019987042895,
+        "rmse": 1.8044445092722843,
+        "mae": 0.45239200896259657,
+        "r2_score": 0.7696495724907311,
+        "mape": 0.6285518760740979
+    },
+    "model_coefficients": {
+        "intercept": 67.24549638178472,
+        "n_coefficients": 27
+    }
+}

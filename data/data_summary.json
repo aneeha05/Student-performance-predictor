@@ -1,0 +1,7 @@
+{
+    "original_rows": 6607,
+    "clean_rows": 6607,
+    "duplicates_removed": 0,
+    "target_column": "Exam_Score",
+    "study_hours_column": "Hours_Studied"
+}

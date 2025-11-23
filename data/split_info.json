@@ -1,0 +1,12 @@
+{
+    "test_size": 0.2,
+    "random_state": 42,
+    "train_samples": 5285,
+    "test_samples": 1322,
+    "total_samples": 6607,
+    "n_features": 27,
+    "train_target_mean": 67.2151371807001,
+    "test_target_mean": 67.3177004538578,
+    "train_target_std": 3.9218570752566424,
+    "test_target_std": 3.7596638776698867
+}
